@@ -1,0 +1,3 @@
+Algorithm,Candidates,Repeats,Average_seconds,Min_seconds,Max_seconds,Checks_per_second
+MD5,100000,5,0.039101,0.038530,0.040869,2557503.88
+SHA1,100000,5,0.035271,0.034764,0.035533,2835196.41
